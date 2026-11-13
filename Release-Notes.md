@@ -5,7 +5,7 @@
 ## 버전 기록
 
 <details>
-<summary><strong>v0.1.0 — 첫 공개 버전 · 출시 준비 중</strong></summary>
+<summary><strong>v0.1.0</strong></summary>
 
 말또는 내가 준비한 대본을 소리 내어 반복해서 읽을 때, 현재 읽는 위치를 놓치지 않도록 도와주는 낭독 연습 앱입니다.
 
